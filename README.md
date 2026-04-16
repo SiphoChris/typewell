@@ -1,45 +1,70 @@
-# typewell
+# TypeWell
 
-This is a Next.js application generated with
-[Create Fumadocs](https://github.com/fuma-nama/fumadocs).
+> The TypeScript learning experience. Persona-based entry points, ecosystem cheatsheets, visual TSConfig explainer, error dictionary, and more.
 
-Run development server:
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Fumadocs](https://img.shields.io/badge/Fumadocs-black?style=flat-square)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-black?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+
+Most people can write TypeScript. Few people write _good_ TypeScript. TypeWell is the on-ramp the official docs aren't — structured around who you are, what you're building, and how you actually learn.
+
+---
+
+## What's inside
+
+| Section | Description |
+|---|---|
+| **Persona entry points** | Tailored starting paths for JS devs, C#/Java devs, and complete beginners |
+| **Ecosystem cheatsheets** | React, Next.js, Node, Drizzle, Zod, tRPC, Prisma, and more |
+| **Visual TSConfig explainer** | See what each compiler option actually does to your project |
+| **Error dictionary** | Plain-language explanations for every TypeScript error |
+| **Skills** | Structured skill docs for AI tools and human developers alike |
+
+---
+
+## Getting started
 
 ```bash
-npm run dev
-# or
+# clone the repo
+git clone https://github.com/typewell/typewell
+cd typewell
+
+# install dependencies
+pnpm install
+
+# start dev server
 pnpm dev
-# or
-yarn dev
 ```
 
-Open http://localhost:3000 with your browser to see the result.
+Requires Node 20+ and pnpm.
 
-## Explore
+---
 
-In the project, you can see:
+## Contributing
 
-- `lib/source.ts`: Code for content source adapter, [`loader()`](https://fumadocs.dev/docs/headless/source-api) provides the interface to access your content.
-- `lib/layout.shared.tsx`: Shared options for layouts, optional but preferred to keep.
+Contributions are very welcome. The best place to start is the **ecosystem cheatsheets** — pick a library you know well and open a PR. See [CONTRIBUTING.md](./CONTRIBUTING.md) for the content format and guidelines.
 
-| Route                     | Description                                            |
-| ------------------------- | ------------------------------------------------------ |
-| `app/(home)`              | The route group for your landing page and other pages. |
-| `app/docs`                | The documentation layout and pages.                    |
-| `app/api/search/route.ts` | The Route Handler for search.                          |
+For larger changes — new sections, structural ideas, or tooling — open an issue first so we can align before you write code.
 
-### Fumadocs MDX
+---
 
-A `source.config.ts` config file has been included, you can customise different options like frontmatter schema.
+## Relationship to the official docs
 
-Read the [Introduction](https://fumadocs.dev/docs/mdx) for further details.
+TypeWell is not a replacement for [typescriptlang.org](https://typescriptlang.org). The official docs are the authoritative reference — TypeWell is the on-ramp. Once you know what you're looking for, go there.
 
-## Learn More
+---
 
-To learn more about Next.js and Fumadocs, take a look at the following
-resources:
+## Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js
-  features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [Fumadocs](https://fumadocs.dev) - learn about Fumadocs
+- [Next.js](https://nextjs.org) — framework
+- [Fumadocs](https://fumadocs.vercel.app) — docs engine
+- [shadcn/ui](https://ui.shadcn.com) — components
+- [TypeScript](https://typescriptlang.org) — obviously
+
+---
+
+## License
+
+MIT © [TypeWell](https://typewell.dev)
